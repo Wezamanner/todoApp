@@ -10,9 +10,7 @@ module.exports = {
     clean: true,
   },
   module: {
-    rules: [
-      { test: /\.css$/, use: ["style-loader", "css-loader"] },
-    ],
+    rules: [{ test: /\.css$/, use: ["style-loader", "css-loader"] }],
   },
   plugins: [
     new HtmlWebpackPlugin({
@@ -20,7 +18,7 @@ module.exports = {
       template: "./src/template.html",
     }),
   ],
-  devServer: {             
+  devServer: {
     static: "./dist",
     port: 8080,
     open: true,
@@ -30,6 +28,6 @@ module.exports = {
     filename: "main.js",
     path: path.resolve(__dirname, "dist"),
     clean: true,
-    publicPath: "https://wezamanner.github.io/todoApp/",   // your repo name, with slashes
-},
+    publicPath: "https://wezamanner.github.io/todoApp/", // your repo name, with slashes
+  },
 };

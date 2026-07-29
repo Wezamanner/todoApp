@@ -26,4 +26,10 @@ module.exports = {
     open: true,
     hot: true,
   },
+  output: {
+    filename: "main.js",
+    path: path.resolve(__dirname, "dist"),
+    clean: true,
+    publicPath: "https://wezamanner.github.io/todoApp/",   // your repo name, with slashes
+},
 };
